@@ -6,26 +6,26 @@ This project designs and implements a simple online portfolio website for a free
 # Functional Requirements
 
 1. The website shall display a gallery of high-quality images showcasing the photographer's work.
-2. The work shall be divided into different portfolios.
-2.1 Each portfolio item includes a title, description, and multiple images.
-3. The website shall provide information about the photographer, including background, experience, and contact details.
-4. The website shall list the photography services offered by the photographer, along with pricing information if applicable.
-5. The website shall display feedback from satisfied clients to build credibility and trust.
-6. Include a contact form for potential clients to reach out for inquiries or bookings.
+1. The work shall be divided into different portfolios.
+1. Each portfolio item Shall include a title, description, and multiple images.
+1. The website shall provide information about the photographer, including background, experience, and contact details.
+1. The website shall list the photography services offered by the photographer, along with pricing information if applicable.
+1. The website shall display feedback from satisfied clients to build credibility and trust.
+1. The website shall include a contact form for potential clients to reach out for inquiries or bookings.
 
 # Quality Attributes
 
 1. The website shall be visually stunning design with an emphasis on showcasing the photographer's work effectively.
-2. All images shall have High-quality with optimized loading times for a seamless user experience.
-3. The website shall have an intuitive navigation for easy exploration of the portfolio and related content.
-4. The website shall have a clear and concise presentation of information for potential clients.
-5. The website shall ensure accessibility features for users with disabilities, such as alternative text for images and keyboard navigation.
+1. All images shall have High-quality with optimized loading times for a seamless user experience.
+1. The website shall have an intuitive navigation for easy exploration of the portfolio and related content.
+1. The website shall have a clear and concise presentation of information for potential clients.
+1. The website shall ensure accessibility features for users with disabilities, such as alternative text for images and keyboard navigation.
 
 # Constraints
 
 1. Development must align with the capabilities and constraints of the WordPress platform and its plugins.
-2. Compatibility with existing WordPress themes and plugins.
-3. Development costs should be kept within a specified budget.
+1. Compatibility with existing WordPress themes and plugins.
+1. Development costs should be kept within a specified budget.
 
 # Actors/ Roles
 
@@ -35,4 +35,4 @@ This project designs and implements a simple online portfolio website for a free
 # Assumptions
 
 1. The target audience includes potential clients interested in hiring a freelance photographer for various projects.
-2. Users are familiar with basic web browsing and form submission.
+1. Users are familiar with basic web browsing and form submission.
