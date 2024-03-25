@@ -36,3 +36,4 @@ This project designs and implements a simple online portfolio website for a free
 
 1. The target audience includes potential clients interested in hiring a freelance photographer for various projects.
 1. Users are familiar with basic web browsing and form submission.
+
